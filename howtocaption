@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caption Academy | Instagram Guide</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #faf7f5;
+    color: #292929;
+    line-height: 1.7;
+}
+
+header {
+    background: #29263d;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+nav {
+    background: #e9aaaa;
+    text-align: center;
+    padding: 14px;
+}
+
+nav a {
+    color: #292929;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: #f5dddd;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.step {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.06);
+}
+
+.step h3 {
+    color: #b65e70;
+    font-size: 22px;
+}
+
+.number {
+    background: #e9aaaa;
+    color: #29263d;
+    border-radius: 50%;
+    padding: 7px 13px;
+    margin-right: 8px;
+}
+
+.example {
+    background: #fceced;
+    padding: 15px;
+    border-left: 4px solid #d77e91;
+    margin-top: 15px;
+}
+
+footer {
+    background: #29263d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CAPTION ACADEMY</h1>
+    <p>Your Guide to Creating the Perfect Instagram Caption</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#guide">How-To Guide</a>
+    <a href="#tips">Caption Tips</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>How to Write an Instagram Caption</h2>
+    <p>
+        Instagram captions help tell the story behind your photos
+        and videos. Whether you are sharing a memory, promoting
+        something, or simply connecting with friends, a strong
+        caption can make your post more engaging.
+        
+        Follow these seven simple steps to learn how to create
+        and publish an Instagram post with a great caption.
+    </p>
+</section>
+
+<div class="container" id="guide">
+
+<h2>7 Steps to Creating an Instagram Post</h2>
+
+<div class="step">
+<h3><span class="number">1</span>Create a New Post</h3>
+<p>
+Tap the plus (+) button at the bottom of your Instagram screen
+to create a new post. You can take a picture or video using
+Instagram or upload existing media from your device.
+</p>
+</div>
+
+<div class="step">
+<h3><span class="number">2</span>Tap Next</h3>
+<p>
+After choosing your picture or video, tap the Next button
+in the top-right corner of your screen.
+</p>
+</div>
+
+<div class="step">
+<h3><span class="number">3</span>Select a Filter or Edit Your Media</h3>
+<p>
+Browse through Instagram's filters to find one that works
+well with your photo or video. You can also use the Edit
+option to adjust your media before posting.
+</p>
+</div>
+
+<div class="step">
+<h3><span class="number">4</span>Tap Next Again</h3>
+<p>
+Once you finish editing your picture or video, tap Next
+in the top-right corner to move to the posting screen.
+</p>
+</div>
+
+<div class="step">
+<h3><span class="number">5</span>Select the Caption Box</h3>
+<p>
+Find the text field labeled "Write a caption." Tap inside
+the box to activate your keyboard and begin writing.
+</p>
+</div>
+
+<div class="step">
+<h3><span class="number">6</span>Write Your Caption</h3>
+<p>
+Now comes the most important part! Write a caption that
+explains your post and catches your audience's attention.
+Instagram allows up to 2,200 characters in a caption.
+</p>
+
+<div class="example">
+<strong>Tips for a successful caption:</strong>
+<ul>
+<li>Start with an interesting opening sentence.</li>
+<li>Keep your message clear and easy to understand.</li>
+<li>Use line breaks to organize longer captions.</li>
+<li>Include a question to encourage comments.</li>
+<li>Use relevant hashtags.</li>
+<li>Consider adding a call to action.</li>
+</ul>
+</div>
+
+<p>
+A call to action encourages your audience to do something,
+such as visit a website, answer a question, or share their
+thoughts in the comments.
+</p>
+</div>
+
+<div class="step">
+<h3><span class="number">7</span>Tap Share</h3>
+<p>
+Once you are happy with your caption, review your post
+and tap Share. Your picture or video and caption will
+then appear on your Instagram feed.
+</p>
+<p>
+You can edit your caption later by opening the three-dot
+menu on your post and selecting Edit.
+</p>
+</div>
+
+</div>
+
+<div class="container" id="tips">
+
+<h2>Extra Tips for Writing Better Captions</h2>
+
+<div class="step">
+<h3>Grab Attention Immediately</h3>
+<p>
+Your first sentence matters. Start with a question,
+interesting fact, or statement that makes people
+want to keep reading.
+</p>
+
+<h3>Make It Personal</h3>
+<p>
+Share a story, experience, or thought that helps
+your audience connect with your post.
+</p>
+
+<h3>Proofread Before Posting</h3>
+<p>
+Check your spelling, punctuation, and grammar.
+A well-written caption makes your post look more
+professional.
+</p>
+
+<h3>Keep Your Audience Engaged</h3>
+<p>
+Ask questions and encourage readers to participate
+in the conversation.
+</p>
+</div>
+
+</div>
+
+<footer>
+<h3>CAPTION ACADEMY</h3>
+<p>A Journalism Class How-To Project</p>
+<p>Learn. Write. Connect.</p>
+</footer>
+
+</body>
+</html>
